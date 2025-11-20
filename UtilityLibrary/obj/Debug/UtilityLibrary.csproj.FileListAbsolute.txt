@@ -1,0 +1,6 @@
+C:\Users\gyane\source\repos\UtilityLibrary\bin\Debug\UtilityLibrary.dll
+C:\Users\gyane\source\repos\UtilityLibrary\bin\Debug\UtilityLibrary.pdb
+C:\Users\gyane\source\repos\UtilityLibrary\obj\Debug\UtilityLibrary.csproj.AssemblyReference.cache
+C:\Users\gyane\source\repos\UtilityLibrary\obj\Debug\UtilityLibrary.csproj.CoreCompileInputs.cache
+C:\Users\gyane\source\repos\UtilityLibrary\obj\Debug\UtilityLibrary.dll
+C:\Users\gyane\source\repos\UtilityLibrary\obj\Debug\UtilityLibrary.pdb

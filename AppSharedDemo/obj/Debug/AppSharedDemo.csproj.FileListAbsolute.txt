@@ -1,0 +1,13 @@
+C:\Users\gyane\source\repos\AppSharedDemo\bin\Debug\AppSharedDemo.exe.config
+C:\Users\gyane\source\repos\AppSharedDemo\bin\Debug\AppSharedDemo.exe
+C:\Users\gyane\source\repos\AppSharedDemo\bin\Debug\AppSharedDemo.pdb
+C:\Users\gyane\source\repos\AppSharedDemo\bin\Debug\UtilityLibrary.dll
+C:\Users\gyane\source\repos\AppSharedDemo\bin\Debug\UtilityLibrary.pdb
+C:\Users\gyane\source\repos\AppSharedDemo\obj\Debug\AppSharedDemo.csproj.AssemblyReference.cache
+C:\Users\gyane\source\repos\AppSharedDemo\obj\Debug\AppSharedDemo.Form1.resources
+C:\Users\gyane\source\repos\AppSharedDemo\obj\Debug\AppSharedDemo.Properties.Resources.resources
+C:\Users\gyane\source\repos\AppSharedDemo\obj\Debug\AppSharedDemo.csproj.GenerateResource.cache
+C:\Users\gyane\source\repos\AppSharedDemo\obj\Debug\AppSharedDemo.csproj.CoreCompileInputs.cache
+C:\Users\gyane\source\repos\AppSharedDemo\obj\Debug\AppShare.90CCBFB2.Up2Date
+C:\Users\gyane\source\repos\AppSharedDemo\obj\Debug\AppSharedDemo.exe
+C:\Users\gyane\source\repos\AppSharedDemo\obj\Debug\AppSharedDemo.pdb

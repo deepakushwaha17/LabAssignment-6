@@ -1,0 +1,13 @@
+C:\Users\gyane\source\repos\AppPrivateDemo\bin\Debug\AppPrivateDemo.exe.config
+C:\Users\gyane\source\repos\AppPrivateDemo\bin\Debug\AppPrivateDemo.exe
+C:\Users\gyane\source\repos\AppPrivateDemo\bin\Debug\AppPrivateDemo.pdb
+C:\Users\gyane\source\repos\AppPrivateDemo\bin\Debug\UtilityLibrary.dll
+C:\Users\gyane\source\repos\AppPrivateDemo\bin\Debug\UtilityLibrary.pdb
+C:\Users\gyane\source\repos\AppPrivateDemo\obj\Debug\AppPrivateDemo.csproj.AssemblyReference.cache
+C:\Users\gyane\source\repos\AppPrivateDemo\obj\Debug\AppPrivateDemo.Form1.resources
+C:\Users\gyane\source\repos\AppPrivateDemo\obj\Debug\AppPrivateDemo.Properties.Resources.resources
+C:\Users\gyane\source\repos\AppPrivateDemo\obj\Debug\AppPrivateDemo.csproj.GenerateResource.cache
+C:\Users\gyane\source\repos\AppPrivateDemo\obj\Debug\AppPrivateDemo.csproj.CoreCompileInputs.cache
+C:\Users\gyane\source\repos\AppPrivateDemo\obj\Debug\AppPriva.FFC8F548.Up2Date
+C:\Users\gyane\source\repos\AppPrivateDemo\obj\Debug\AppPrivateDemo.exe
+C:\Users\gyane\source\repos\AppPrivateDemo\obj\Debug\AppPrivateDemo.pdb
